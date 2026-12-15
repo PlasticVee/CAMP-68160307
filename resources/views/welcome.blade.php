@@ -1,91 +1,91 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html>
+    <head>
+        <title>Workshop#HTML-FORM</title>
+        <link rel="stylesheet" href="{{ asset('css/mycss.css') }}" />
+    </head>
+        <body>
+            <form action="#" method="get">
+                <table>
+                    <thead>
+                        <tr>
+                            <th cosplan="2">
+                                <h1>Workshop#HTML-FORM</h1>
+                            </th>
+                        </tr>
+                    </thead>
+            <table>
+                <tr>
+                    <td>ชื่อ</td>
+                    <td>
+                    <input type="text" name="fname" />
+                </td>
+                </tr>
+                <tr>
+                    <td>สกุล</td>
+                    <td>
+                    <input type="text" name="lname" />
+                </td>
+                </tr>
+                <tr>
+                    <td>วัน/เดือน/ปีเกิด</td>
+                    <td>
+                    <input type="date" name="bday" />
+                </td>
+                </tr>
+                <tr>
+                    <td>อายุ</td>
+                    <td>
+                    <input type="number" name="age" />
+                </td>
+                </tr>
+                <tr>
+                    <td>เพศ</td>
+                    <td>
+                        <input type="radio" name="gender" value="male"> ชาย
+                        <input type="radio" name="gender" value="female"> หญิง
+                    </td>
+                </tr>
+                <tr>
+                    <td>รูป</td>
+                    <td>
+                        <input type="file" name="image" />
+                    </td>
+                </tr>
+                <tr>
+                    <td>ที่อยู่</td>
+                    <td>
+                        <textarea name="address" rows="6" cols="30"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>สีที่ชอบ</td>
+                    <td>
+                        <select name="color">
+                            <option value="red">แดง</option>
+                            <option value="green">เขียว</option>
+                            <option value="blue">น้ำเงิน</option>
+                    </td>
+                </tr>
+                <tr>
+                    <td>แนวเพลงที่ชอบ</td>
+                    <td>
+                    <input type="radio" radio name="music" value="1"> เพื่อชีวิต
+                    <input type="radio" radio name="music" value="2"> ลูกทุ่ง
+                    <input type="radio" radio name="music" value="3"> อื่นๆ
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                    </br>
+                        <input type="checkbox" name="consent" value="yes"> ยินยอมให้เก็บข้อมูล
+                    </td>
+                </tr>
+                <tr>
+                        <td></br><input type="reset" value="Reset" /></td>
+                        <td></br><input type="submit" value="Submit" /></td>
+                </tr>
+            </table>
+        </body>
+    </html>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Resume</title>
-</head>
-
-<body bgcolor="#eeeeee">
-
-    <table width="900" align="center" cellpadding="25" cellspacing="0" bgcolor="#ffffff">
-        <tr>
-
-            <!-- Left Sidebar -->
-            <td width="30%" bgcolor="#24364b" valign="top">
-
-                <center>
-                    <h1>
-                        <font color="white">Resume</font>
-                    </h1>
-
-                    <p>
-                        <font color="#cbd5e1">Software Engineering Student</font>
-                    </p>
-                </center>
-
-                <hr>
-
-                <h3><font color="white">CONTACT</font></h3>
-
-                <p><font color="white">Email: your-email@example.com</font></p>
-                <p><font color="white">Location: Thailand</font></p>
-
-                <br>
-
-                <h3><font color="white">SKILLS</font></h3>
-
-                <ul>
-                    <li><font color="white">Java</font></li>
-                    <li><font color="white">Object-Oriented Programming</font></li>
-                </ul>
-
-                <br>
-
-                <h3><font color="white">LANGUAGES</font></h3>
-
-            </td>
-
-            <!-- Right Content -->
-            <td width="70%" valign="top">
-
-                <h1>Werapat Pumpoung</h1>
-                <h3>Software Engineering Student</h3>
-
-                <hr>
-
-                <h2>PROFILE</h2>
-
-                <p>
-                    I am a Ungraduate student in Software Engineering
-                    at the Faculty of Informatics.
-                </p>
-
-                <br>
-
-                <h2>EDUCATION</h2>
-
-                <p>
-                    Ungraduate secondary years.
-                </p>
-
-                <h3>University</h3>
-                <p>
-                    Buraphat University
-                </p>
-
-                <p>Faculty of Informatics</p>
-                <p>Software Engineering</p>
-                <p>2025 - Present</p>
-
-                <br>
-
-            </td>
-
-        </tr>
-    </table>
-
-</body>
-</html>
