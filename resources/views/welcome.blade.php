@@ -46,11 +46,6 @@
 
                 <h3><font color="white">LANGUAGES</font></h3>
 
-                <ul>
-                    <li><font color="white">Thai</font></li>
-                    <li><font color="white">English</font></li>
-                </ul>
-
             </td>
 
             <!-- Right Content -->
