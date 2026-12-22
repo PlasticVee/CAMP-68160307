@@ -1,124 +1,137 @@
+
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Workshop#HTML-FORM</title>
 
+    <!-- เรียกใช้ CSS โดยไม่ผ่าน Vite -->
     <link rel="stylesheet" href="{{ asset('css/mycss.css') }}">
 </head>
 
 <body>
 
-    <form action="#" method="get" class="form-card">
+    <main class="page-container">
 
-        <table class="form-table">
+        <form action="#" method="get" class="form-card">
 
-            <thead>
-                <tr>
-                    <th colspan="2">
-                        <h1>Workshop#HTML-FORM</h1>
-                        <p>กรุณากรอกข้อมูลส่วนตัว</p>
-                    </th>
-                </tr>
-            </thead>
+            <!-- Header -->
+            <header class="form-header">
+                <h1>Workshop#HTML-FORM</h1>
+                <p>กรุณากรอกข้อมูลส่วนตัว</p>
+            </header>
 
-            <tbody>
+            <!-- Form Fields -->
+            <div class="form-fields">
 
-                <tr>
-                    <td><label for="fname">ชื่อ</label></td>
-                    <td><input type="text" id="fname" name="fname"></td>
-                </tr>
+                <!-- ชื่อ -->
+                <div class="form-row">
+                    <label for="fname">ชื่อ</label>
+                    <input type="text" id="fname" name="fname">
+                </div>
 
-                <tr>
-                    <td><label for="lname">สกุล</label></td>
-                    <td><input type="text" id="lname" name="lname"></td>
-                </tr>
+                <!-- สกุล -->
+                <div class="form-row">
+                    <label for="lname">สกุล</label>
+                    <input type="text" id="lname" name="lname">
+                </div>
 
-                <tr>
-                    <td><label for="bday">วัน/เดือน/ปีเกิด</label></td>
-                    <td><input type="date" id="bday" name="bday"></td>
-                </tr>
+                <!-- วันเกิด -->
+                <div class="form-row">
+                    <label for="bday">วัน/เดือน/ปีเกิด</label>
+                    <input type="date" id="bday" name="bday">
+                </div>
 
-                <tr>
-                    <td><label for="age">อายุ</label></td>
-                    <td><input type="number" id="age" name="age"></td>
-                </tr>
+                <!-- อายุ -->
+                <div class="form-row">
+                    <label for="age">อายุ</label>
+                    <input type="number" id="age" name="age" min="0">
+                </div>
 
-                <tr>
-                    <td>เพศ</td>
-                    <td>
-                        <label>
-                            <input type="radio" name="gender" value="male"> ชาย
+                <!-- เพศ -->
+                <div class="form-row">
+                    <span class="field-label">เพศ</span>
+
+                    <div class="choice-group">
+                        <label class="choice">
+                            <input type="radio" name="gender" value="male">
+                            ชาย
                         </label>
 
-                        <label>
-                            <input type="radio" name="gender" value="female"> หญิง
+                        <label class="choice">
+                            <input type="radio" name="gender" value="female">
+                            หญิง
                         </label>
-                    </td>
-                </tr>
+                    </div>
+                </div>
 
-                <tr>
-                    <td><label for="image">รูป</label></td>
-                    <td><input type="file" id="image" name="image"></td>
-                </tr>
+                <!-- รูป -->
+                <div class="form-row">
+                    <label for="image">รูป</label>
+                    <input type="file" id="image" name="image" accept="image/*">
+                </div>
 
-                <tr>
-                    <td><label for="address">ที่อยู่</label></td>
-                    <td>
-                        <textarea id="address" name="address" rows="5"></textarea>
-                    </td>
-                </tr>
+                <!-- ที่อยู่ -->
+                <div class="form-row">
+                    <label for="address">ที่อยู่</label>
+                    <textarea id="address" name="address" rows="5"></textarea>
+                </div>
 
-                <tr>
-                    <td><label for="color">สีที่ชอบ</label></td>
-                    <td>
-                        <select id="color" name="color">
-                            <option value="red">แดง</option>
-                            <option value="green">เขียว</option>
-                            <option value="blue">น้ำเงิน</option>
-                        </select>
-                    </td>
-                </tr>
+                <!-- สีที่ชอบ -->
+                <div class="form-row">
+                    <label for="color">สีที่ชอบ</label>
 
-                <tr>
-                    <td>แนวเพลงที่ชอบ</td>
-                    <td>
-                        <label>
-                            <input type="radio" name="music" value="1"> เพื่อชีวิต
+                    <select id="color" name="color">
+                        <option value="red">แดง</option>
+                        <option value="green">เขียว</option>
+                        <option value="blue">น้ำเงิน</option>
+                    </select>
+                </div>
+
+                <!-- แนวเพลง -->
+                <div class="form-row">
+                    <span class="field-label">แนวเพลงที่ชอบ</span>
+
+                    <div class="choice-group">
+                        <label class="choice">
+                            <input type="radio" name="music" value="1">
+                            เพื่อชีวิต
                         </label>
 
-                        <label>
-                            <input type="radio" name="music" value="2"> ลูกทุ่ง
+                        <label class="choice">
+                            <input type="radio" name="music" value="2">
+                            ลูกทุ่ง
                         </label>
 
-                        <label>
-                            <input type="radio" name="music" value="3"> อื่นๆ
+                        <label class="choice">
+                            <input type="radio" name="music" value="3">
+                            อื่นๆ
                         </label>
-                    </td>
-                </tr>
+                    </div>
+                </div>
 
-                <tr>
-                    <td colspan="2" class="consent">
-                        <label>
-                            <input type="checkbox" name="consent" value="yes">
-                            ยินยอมให้เก็บข้อมูล
-                        </label>
-                    </td>
-                </tr>
+                <!-- ยินยอม -->
+                <div class="consent-row">
+                    <label class="choice">
+                        <input type="checkbox" name="consent" value="yes">
+                        ยินยอมให้เก็บข้อมูล
+                    </label>
+                </div>
 
-                <tr>
-                    <td colspan="2" class="form-actions">
-                        <input type="reset" value="Reset">
-                        <input type="submit" value="Submit">
-                    </td>
-                </tr>
+            </div>
 
-            </tbody>
-        </table>
+            <!-- Buttons -->
+            <div class="form-actions">
+                <input type="reset" value="Reset" class="btn btn-reset">
+                <input type="submit" value="Submit" class="btn btn-submit">
+            </div>
 
-    </form>
+        </form>
+
+    </main>
 
 </body>
 </html>

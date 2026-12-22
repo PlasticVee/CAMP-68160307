@@ -1,8 +1,315 @@
-/*
-file: mycss.css
-*/
-h1{
-    color:aquamarine;
 
+/* ==========================
+   1. Global Settings
+========================== */
+
+* {
+    box-sizing: border-box;
 }
 
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    font-family: "Leelawadee UI", "Noto Sans Thai", Tahoma, sans-serif;
+    color: #334155;
+
+    background: linear-gradient(
+        135deg,
+        #e0e7ff,
+        #fce7f3
+    );
+}
+
+
+/* ==========================
+   2. Center Form
+========================== */
+
+.page-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+}
+
+
+/* ==========================
+   3. Form Card
+========================== */
+
+.form-card {
+    width: 100%;
+    max-width: 700px;
+
+    padding: 35px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #f1f5f9;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ==========================
+   4. Header
+========================== */
+
+.form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-header h1 {
+    margin: 0;
+
+    font-size: 30px;
+    font-weight: 700;
+
+    color: #4f46e5;
+}
+
+.form-header p {
+    margin-top: 10px;
+
+    font-size: 15px;
+    color: #94a3b8;
+}
+
+
+/* ==========================
+   5. Form Layout
+========================== */
+
+.form-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: 160px minmax(0, 1fr);
+
+    align-items: center;
+    gap: 15px;
+}
+
+.form-row > label,
+.field-label {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* ==========================
+   6. Input / Select / Textarea
+========================== */
+
+.form-row input[type="text"],
+.form-row input[type="number"],
+.form-row input[type="date"],
+.form-row select,
+.form-row textarea {
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 11px 13px;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    color: #334155;
+
+    background-color: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+
+    outline: none;
+
+    transition: all 0.2s ease;
+}
+
+
+/* Focus Effect */
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+
+    border-color: #6366f1;
+
+    background-color: #ffffff;
+
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+
+/* Textarea */
+
+.form-row textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+
+/* File Input */
+
+.form-row input[type="file"] {
+    width: 100%;
+    min-width: 0;
+
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.form-row input[type="file"]::file-selector-button {
+    padding: 8px 12px;
+    margin-right: 10px;
+
+    font-family: inherit;
+
+    background-color: #eef2ff;
+    color: #4f46e5;
+
+    border: none;
+    border-radius: 7px;
+
+    cursor: pointer;
+}
+
+
+/* ==========================
+   7. Radio / Checkbox
+========================== */
+
+.choice-group {
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+    gap: 18px;
+}
+
+.choice {
+    display: inline-flex;
+
+    align-items: center;
+    gap: 7px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+.choice input {
+    accent-color: #6366f1;
+    cursor: pointer;
+}
+
+
+/* Consent */
+
+.consent-row {
+    margin-top: 5px;
+    padding-top: 15px;
+
+    border-top: 1px solid #f1f5f9;
+}
+
+
+/* ==========================
+   8. Buttons
+========================== */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+
+    margin-top: 25px;
+}
+
+.btn {
+    padding: 11px 26px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    border: none;
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+
+/* Reset Button */
+
+.btn-reset {
+    color: #475569;
+    background-color: #e2e8f0;
+}
+
+.btn-reset:hover {
+    background-color: #cbd5e1;
+}
+
+
+/* Submit Button */
+
+.btn-submit {
+    color: white;
+    background-color: #4f46e5;
+}
+
+.btn-submit:hover {
+    background-color: #4338ca;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+
+/* ==========================
+   9. Responsive
+========================== */
+
+@media (max-width: 600px) {
+
+    .form-card {
+        padding: 25px 20px;
+    }
+
+    .form-header h1 {
+        font-size: 23px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 7px;
+    }
+
+    .choice-group {
+        gap: 14px;
+    }
+
+    .form-actions {
+        justify-content: center;
+    }
+
+    .btn {
+        flex: 1;
+    }
+}
