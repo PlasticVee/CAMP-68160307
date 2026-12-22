@@ -8,8 +8,7 @@
 
     <title>Workshop#HTML-FORM</title>
 
-    <!-- เรียกใช้ CSS โดยไม่ผ่าน Vite -->
-    <link rel="stylesheet" href="{{ asset('css/mycss.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/mycss.css') }}?v=2">
 </head>
 
 <body>
@@ -18,40 +17,33 @@
 
         <form action="#" method="get" class="form-card">
 
-            <!-- Header -->
             <header class="form-header">
                 <h1>Workshop#HTML-FORM</h1>
                 <p>กรุณากรอกข้อมูลส่วนตัว</p>
             </header>
 
-            <!-- Form Fields -->
             <div class="form-fields">
 
-                <!-- ชื่อ -->
                 <div class="form-row">
                     <label for="fname">ชื่อ</label>
                     <input type="text" id="fname" name="fname">
                 </div>
 
-                <!-- สกุล -->
                 <div class="form-row">
                     <label for="lname">สกุล</label>
                     <input type="text" id="lname" name="lname">
                 </div>
 
-                <!-- วันเกิด -->
                 <div class="form-row">
                     <label for="bday">วัน/เดือน/ปีเกิด</label>
                     <input type="date" id="bday" name="bday">
                 </div>
 
-                <!-- อายุ -->
                 <div class="form-row">
                     <label for="age">อายุ</label>
-                    <input type="number" id="age" name="age" min="0">
+                    <input type="number" id="age" name="age">
                 </div>
 
-                <!-- เพศ -->
                 <div class="form-row">
                     <span class="field-label">เพศ</span>
 
@@ -68,19 +60,16 @@
                     </div>
                 </div>
 
-                <!-- รูป -->
                 <div class="form-row">
                     <label for="image">รูป</label>
-                    <input type="file" id="image" name="image" accept="image/*">
+                    <input type="file" id="image" name="image">
                 </div>
 
-                <!-- ที่อยู่ -->
                 <div class="form-row">
                     <label for="address">ที่อยู่</label>
                     <textarea id="address" name="address" rows="5"></textarea>
                 </div>
 
-                <!-- สีที่ชอบ -->
                 <div class="form-row">
                     <label for="color">สีที่ชอบ</label>
 
@@ -91,7 +80,6 @@
                     </select>
                 </div>
 
-                <!-- แนวเพลง -->
                 <div class="form-row">
                     <span class="field-label">แนวเพลงที่ชอบ</span>
 
@@ -113,7 +101,6 @@
                     </div>
                 </div>
 
-                <!-- ยินยอม -->
                 <div class="consent-row">
                     <label class="choice">
                         <input type="checkbox" name="consent" value="yes">
@@ -123,7 +110,6 @@
 
             </div>
 
-            <!-- Buttons -->
             <div class="form-actions">
                 <input type="reset" value="Reset" class="btn btn-reset">
                 <input type="submit" value="Submit" class="btn btn-submit">
