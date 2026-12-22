@@ -1,9 +1,195 @@
-@import 'tailwindcss';
+/* ตั้งค่าพื้นฐาน */
+* {
+    box-sizing: border-box;
+}
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+body {
+    margin: 0;
+    min-height: 100vh;
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+
+    font-family: "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif;
+    color: #333;
+
+    background: linear-gradient(135deg, #e0e7ff, #fce7f3);
+}
+
+/* กล่อง Form */
+.form-card {
+    width: 100%;
+    max-width: 700px;
+
+    padding: 35px;
+
+    background-color: white;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+}
+
+/* ตาราง */
+.form-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 13px;
+}
+
+/* หัวข้อ */
+.form-table thead th {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.form-table h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #4f46e5;
+}
+
+.form-table thead p {
+    margin: 8px 0 0;
+    color: #888;
+    font-size: 14px;
+}
+
+/* ช่องชื่อหัวข้อ */
+.form-table tbody td:first-child {
+    width: 180px;
+    font-weight: bold;
+    vertical-align: middle;
+    padding-right: 15px;
+}
+
+/* ช่องกรอกข้อมูล */
+.form-table input[type="text"],
+.form-table input[type="number"],
+.form-table input[type="date"],
+.form-table select,
+.form-table textarea {
+    width: 100%;
+    padding: 11px 13px;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    border: 1px solid #ddd;
+    border-radius: 9px;
+
+    outline: none;
+    background-color: #fafafa;
+
+    transition: 0.2s;
+}
+
+/* เมื่อคลิกช่องกรอกข้อมูล */
+.form-table input:focus,
+.form-table select:focus,
+.form-table textarea:focus {
+    border-color: #6366f1;
+    background-color: white;
+
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+/* Textarea */
+.form-table textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* Radio และ Checkbox */
+.form-table input[type="radio"],
+.form-table input[type="checkbox"] {
+    accent-color: #6366f1;
+    cursor: pointer;
+}
+
+.form-table label {
+    cursor: pointer;
+    margin-right: 12px;
+}
+
+/* ช่องเลือกไฟล์ */
+.form-table input[type="file"] {
+    width: 100%;
+    font-family: inherit;
+}
+
+/* Checkbox ยินยอม */
+.consent {
+    padding-top: 10px;
+}
+
+/* ปุ่ม */
+.form-actions {
+    text-align: right;
+    padding-top: 15px;
+}
+
+.form-actions input {
+    padding: 11px 25px;
+    margin-left: 8px;
+
+    border: none;
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* ปุ่ม Reset */
+.form-actions input[type="reset"] {
+    color: #555;
+    background-color: #e5e7eb;
+}
+
+.form-actions input[type="reset"]:hover {
+    background-color: #d1d5db;
+}
+
+/* ปุ่ม Submit */
+.form-actions input[type="submit"] {
+    color: white;
+    background-color: #4f46e5;
+}
+
+.form-actions input[type="submit"]:hover {
+    background-color: #4338ca;
+    transform: translateY(-2px);
+}
+
+/* Responsive สำหรับมือถือ */
+@media (max-width: 600px) {
+
+    .form-card {
+        padding: 22px 18px;
+    }
+
+    .form-table thead h1 {
+        font-size: 22px;
+    }
+
+    .form-table tbody tr {
+        display: block;
+        margin-bottom: 15px;
+    }
+
+    .form-table tbody td {
+        display: block;
+        width: 100% !important;
+        padding: 5px 0;
+    }
+
+    .form-actions {
+        text-align: center;
+    }
 }
